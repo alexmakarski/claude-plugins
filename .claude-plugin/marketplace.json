@@ -1,0 +1,50 @@
+{
+  "name": "alexmakarski",
+  "owner": {
+    "name": "Alex Makarski",
+    "url": "https://github.com/alexmakarski"
+  },
+  "description": "Alex Makarski's Claude Code plugins: business-diagnostic methods and agentic dev tools. Add this marketplace once to install any of them.",
+  "plugins": [
+    {
+      "name": "seal",
+      "source": { "source": "github", "repo": "alexmakarski/seal-method" },
+      "description": "SEAL Protocol: a multi-phase audit method that finds the vital few things that matter and backs them with verified evidence.",
+      "author": { "name": "Alex Makarski" },
+      "homepage": "https://github.com/alexmakarski/seal-method",
+      "license": "MIT"
+    },
+    {
+      "name": "orca",
+      "source": { "source": "github", "repo": "alexmakarski/orca-method" },
+      "description": "ORCA: multi-phase operational diagnostics. Map, Measure, Prioritize, Implement.",
+      "author": { "name": "Alex Makarski" },
+      "homepage": "https://github.com/alexmakarski/orca-method",
+      "license": "MIT"
+    },
+    {
+      "name": "bear",
+      "source": { "source": "github", "repo": "alexmakarski/bear-method" },
+      "description": "BEAR: Buyer Environment Analysis & Repositioning. Diagnoses why business development stopped working by analyzing market shifts and competitive convergence.",
+      "author": { "name": "Alex Makarski" },
+      "homepage": "https://github.com/alexmakarski/bear-method",
+      "license": "MIT"
+    },
+    {
+      "name": "via-negativa",
+      "source": { "source": "github", "repo": "alexmakarski/via-negativa-method" },
+      "description": "Via Negativa: a systems audit method that improves any system through subtraction before addition. Three depths plus an isolated red-team critic.",
+      "author": { "name": "Alex Makarski" },
+      "homepage": "https://github.com/alexmakarski/via-negativa-method",
+      "license": "MIT"
+    },
+    {
+      "name": "critic-gauntlet",
+      "source": { "source": "github", "repo": "alexmakarski/critic-gauntlet" },
+      "description": "Adversarial multi-model architecture critic. Four AI models argue against your proposal in parallel; raw objections surfaced verbatim, then synthesized.",
+      "author": { "name": "Alex Makarski" },
+      "homepage": "https://github.com/alexmakarski/critic-gauntlet",
+      "license": "MIT"
+    }
+  ]
+}
