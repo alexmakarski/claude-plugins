@@ -45,6 +45,14 @@
       "author": { "name": "Alex Makarski" },
       "homepage": "https://github.com/alexmakarski/critic-gauntlet",
       "license": "MIT"
+    },
+    {
+      "name": "waterfall-lint",
+      "source": { "source": "github", "repo": "alexmakarski/waterfall-lint" },
+      "description": "Sequential multi-critic QA loop that scrubs a finished artifact until critics run dry. Findings fact-checked against receipts, defects fixed at class level. Sibling of critic-gauntlet (verdict vs scrub).",
+      "author": { "name": "Alex Makarski" },
+      "homepage": "https://github.com/alexmakarski/waterfall-lint",
+      "license": "MIT"
     }
   ]
 }
