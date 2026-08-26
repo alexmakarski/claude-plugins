@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "seal",
-      "source": { "source": "github", "repo": "alexmakarski/seal-method" },
+      "source": { "source": "git", "url": "https://github.com/alexmakarski/seal-method.git" },
       "description": "SEAL Protocol: a multi-phase audit method that finds the vital few things that matter and backs them with verified evidence.",
       "author": { "name": "Alex Makarski" },
       "homepage": "https://github.com/alexmakarski/seal-method",
@@ -16,7 +16,7 @@
     },
     {
       "name": "orca",
-      "source": { "source": "github", "repo": "alexmakarski/orca-method" },
+      "source": { "source": "git", "url": "https://github.com/alexmakarski/orca-method.git" },
       "description": "ORCA: multi-phase operational diagnostics. Map, Measure, Prioritize, Implement.",
       "author": { "name": "Alex Makarski" },
       "homepage": "https://github.com/alexmakarski/orca-method",
@@ -24,7 +24,7 @@
     },
     {
       "name": "bear",
-      "source": { "source": "github", "repo": "alexmakarski/bear-method" },
+      "source": { "source": "git", "url": "https://github.com/alexmakarski/bear-method.git" },
       "description": "BEAR: Buyer Environment Analysis & Repositioning. Diagnoses why business development stopped working by analyzing market shifts and competitive convergence.",
       "author": { "name": "Alex Makarski" },
       "homepage": "https://github.com/alexmakarski/bear-method",
@@ -32,7 +32,7 @@
     },
     {
       "name": "via-negativa",
-      "source": { "source": "github", "repo": "alexmakarski/via-negativa-method" },
+      "source": { "source": "git", "url": "https://github.com/alexmakarski/via-negativa-method.git" },
       "description": "Via Negativa: a systems audit method that improves any system through subtraction before addition. Three depths plus an isolated red-team critic.",
       "author": { "name": "Alex Makarski" },
       "homepage": "https://github.com/alexmakarski/via-negativa-method",
@@ -40,7 +40,7 @@
     },
     {
       "name": "critic-gauntlet",
-      "source": { "source": "github", "repo": "alexmakarski/critic-gauntlet" },
+      "source": { "source": "git", "url": "https://github.com/alexmakarski/critic-gauntlet.git" },
       "description": "Adversarial multi-model architecture critic. Four AI models argue against your proposal in parallel; raw objections surfaced verbatim, then synthesized.",
       "author": { "name": "Alex Makarski" },
       "homepage": "https://github.com/alexmakarski/critic-gauntlet",
@@ -48,7 +48,7 @@
     },
     {
       "name": "waterfall-lint",
-      "source": { "source": "github", "repo": "alexmakarski/waterfall-lint" },
+      "source": { "source": "git", "url": "https://github.com/alexmakarski/waterfall-lint.git" },
       "description": "Sequential multi-critic QA loop that scrubs a finished artifact until critics run dry. Findings fact-checked against receipts, defects fixed at class level. Sibling of critic-gauntlet (verdict vs scrub).",
       "author": { "name": "Alex Makarski" },
       "homepage": "https://github.com/alexmakarski/waterfall-lint",
